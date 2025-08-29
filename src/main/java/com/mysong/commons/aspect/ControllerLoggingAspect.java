@@ -1,4 +1,4 @@
-package com.mysong.commons.loggin;
+package com.mysong.commons.aspect;
 
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
